@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/ieee2030-5
+module github.com/ThingsPanel/thingspanel-plugin-ieee2030-5
 
 go 1.22
 
